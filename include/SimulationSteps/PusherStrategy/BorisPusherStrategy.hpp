@@ -154,6 +154,8 @@ public:
         Float sub_dt = dt / static_cast<Float>(sub_steps);
         q_prim = static_cast<Float>(0.5) * sub_dt * q_over_m; // half of time step times q over m
 
+        // komentarz
+
         // --- POCZĄTEK ALGORITMU BORISA (Relatywistycznego) ---
         for (auto step = 0; step < sub_steps; ++step)
         {
